@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 5</title>
+</head>
+<body>
+    <h1>Exercise 5</h1>
+    <img id="randomImg" src="" alt="Random Fursuit Image" style="width: 300px; height: auto;">
+    <br><br>
+    <button onclick="loadRandomImage()">Load Random Fursuit Image</button>
+    <script>
+        let images = [
+            "https://nureba.furtrack.com/10487/1403322-ui2d.jpg",
+            "https://nureba.furtrack.com/10487/1403323-feap.jpg",
+            "https://nureba.furtrack.com/10487/1403320-vxpm.jpg"
+        ];
+        function loadRandomImage() {
+            let randomIndex = Math.floor(Math.random() * images.length);
+            document.getElementById("randomImg").src = images[randomIndex];
+        }
+        loadRandomImage();
+    </script>
+</body>
+</html>
